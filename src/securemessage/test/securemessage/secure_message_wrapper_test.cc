@@ -18,7 +18,7 @@
 
 #include <gtest/gtest.h>
 
-#include "src/main/proto/securemessage.pb.h"
+#include "securemessage.pb.h"
 
 static const ::securemessage::SigScheme kSignatureScheme =
     ::securemessage::SigScheme::ECDSA_P256_SHA256;
