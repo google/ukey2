@@ -16,7 +16,7 @@ cc_library(
     ],
     deps = [
         "//:cc_proto",
-        "@com_google_absl//absl/strings:string_view",
+        "@abseil-cpp//absl/strings:string_view",
         "//src/securemessage:securemessage_common",
         "//src/securemessage:securemessage_cpp_protobuf",
         "//src/securemessage:securemessage_openssl",
@@ -37,7 +37,7 @@ cc_test(
     ],
     deps = [
         ":cpp",
-        "@com_google_googletest//:gtest_main",
+        "@googletest//:gtest_main",
         "//src/securemessage:securemessage_common",
         "//src/securemessage:securemessage_cpp_protobuf",
     ],
@@ -48,8 +48,8 @@ cc_binary(
     srcs = ["src/securegcm/ukey2_shell.cc"],
     deps = [
         ":cpp",
-        "@com_google_absl//absl/container:fixed_array",
-        "@com_google_absl//absl/flags:flag",
-        "@com_google_absl//absl/flags:parse",
+        "@abseil-cpp//absl/container:fixed_array",
+        "@abseil-cpp//absl/flags:flag",
+        "@abseil-cpp//absl/flags:parse",
     ],
 )

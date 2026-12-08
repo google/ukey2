@@ -1,0 +1,9 @@
+module(
+    name = "ukey2",
+)
+
+bazel_dep(name = "rules_cc", version = "0.2.29")
+bazel_dep(name = "abseil-cpp", version = "20260817.0")
+bazel_dep(name = "protobuf", version = "36.2")
+bazel_dep(name = "boringssl", version = "0.20261105.0")
+bazel_dep(name = "googletest", version = "1.18.0.bcr.1", dev_dependency = True)
